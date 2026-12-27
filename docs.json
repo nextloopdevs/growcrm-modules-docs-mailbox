@@ -1,0 +1,49 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Grow CRM - MailBox",
+  "colors": {
+    "primary": "#16a34a",
+    "light": "#22c55e",
+    "dark": "#15803d"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Getting Started",
+        "pages": [
+          "getting-started"
+        ]
+      },
+      {
+        "group": "Setup",
+        "pages": [
+          "connecting-your-mailbox",
+          "mailbox-settings"
+        ]
+      },
+      {
+        "group": "Using the Mailbox",
+        "pages": [
+          "reading-email",
+          "organizing-email",
+          "composing-and-sending",
+          "sending-and-failures"
+        ]
+      },
+      {
+        "group": "Admin",
+        "pages": [
+          "general-settings",
+          "managing-mailboxes"
+        ]
+      },
+      {
+        "group": "Reference",
+        "pages": [
+          "how-syncing-works"
+        ]
+      }
+    ]
+  }
+}
